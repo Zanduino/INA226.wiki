@@ -1,4 +1,4 @@
-## begin(MaxAmps, MaxShuntmV, ShuntResistance);
+## begin(MaxShuntmV, ShuntResistance);
 
 This function will set up the INA226 with the appropriate internal calibration setting so that the output readings for amps and watts are correct.  If the settings are entered incorrectly the readings for bus voltage and shunt voltage will remain unchanged and correct, the internal computations to derive power will be incorrect.
 
