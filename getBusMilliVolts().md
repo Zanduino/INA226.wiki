@@ -1,0 +1,20 @@
+## getBusMilliVolts([wait]);
+
+This function returns the bus voltage in units of millivolts. The INA226 has an internal accuracy of 2.5 μV. The bus voltage is returned as an unsigned 16-bit integer as the voltage cannot go below zero. The optional boolean parameter, when set to "true", will wait for any active conversions to complete before returning the new value. If the system mode is set to triggered measurements rather than continuous ones (see [setMode()](https://github.com/SV-Zanshin/INA226/wiki/setMode()) for details) then the next measurement is triggered by this read.
+
+***
+
+### Example:
+
+    INA226_Class INA226(); // Instantiate the class
+    void setup() {
+      INA226.begin(50,100000); // 5V bus with maximum current of 500mA
+                               // A 0.1 Ohm shunt resistor generates 50mV max
+    } // of setup
+    void loop() {
+      uint16_t BusMillivolts = INA226.getBusMillivolts();
+      Serial.print("Bus voltage is ");
+      Serial.print((float)BusMillivolts/1000,3);
+      Serial.print(" Volts\n");
+      delay(5000); // wait 5 seconds before next measurement        
+    } // of main loop
