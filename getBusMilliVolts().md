@@ -2,7 +2,7 @@
 
 This function returns the bus voltage in units of millivolts. The INA226 has an internal accuracy of 1.25 mV for the bus measurements. The bus voltage is returned as an unsigned 16-bit integer as the voltage cannot go below zero. The optional boolean parameter, when set to "true", will wait for any active conversions to complete before returning the new value. If the system mode is set to triggered measurements rather than continuous ones (see [setMode()](https://github.com/SV-Zanshin/INA226/wiki/setMode()) for details) then the next measurement is triggered by this read.
 
-This value is directly read from the INA226 registers and is not affected by the settings for calibration given in the [begin()](https://github.com/SV-Zanshin/INA226/wiki/begin() function call.
+This value is directly read from the INA226 registers and is not affected by the settings for calibration given in the [begin()](https://github.com/SV-Zanshin/INA226/wiki/begin()) function call.
 
 ***
 
