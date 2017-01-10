@@ -20,13 +20,17 @@ The INA226 uses the industry standard [I2C](https://en.wikipedia.org/wiki/I%C2%B
 </tr>
 </table>
 
+I have a 200Amp / 50mV shunt which is initialized with begin(50,25);
+
 ***
 
 ### Example:
     INA226_Class INA226(); // Instantiate the class
     void setup() {
-      INA226.begin(50,100000); // Assuming 5V bus with maximum current of 500mA
-                               // A 0.1Ohm shunt resistor will generate 50mV at max bus amperage
-                               // Note that a power resistor should be used to dissipate any heat,
-                               // Watts = Amps² x Resistance (so 0.025W in this case)
+      INA226.begin(50,100000); // 5V bus with maximum current of 500mA
+                               // A 0.1 Ohm shunt resistor generates 50mV max
+                               // Note that a power resistor should be used 
+                               // to dissipate any heat, 
+                               // Watts = Amps² x Resistance (0.025W in this case)
     } // of setup
+
