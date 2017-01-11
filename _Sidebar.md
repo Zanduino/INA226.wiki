@@ -1,7 +1,10 @@
 ## Overview
 [Overview](https://github.com/SV-Zanshin/INA226/wiki)  
 [Installation](https://github.com/SV-Zanshin/INA226/wiki/Installation)  
-[Class Instantiation](https://github.com/SV-Zanshin/INA226/wiki/Class-Instantiation)  
+[Class Instantiation](https://github.com/SV-Zanshin/INA226/wiki/Class-Instantiation)
+## Example Programs
+[DisplayReadings](https://github.com/SV-Zanshin/INA226/wiki/DisplayReadings)
+[BackgroundRead](https://github.com/SV-Zanshin/INA226/wiki/BackgroundRead)
 ## Public Functions
 [begin()](https://github.com/SV-Zanshin/INA226/wiki/begin())  
 [getBusMilliVolts()](https://github.com/SV-Zanshin/INA226/wiki/getBusMilliVolts())  
