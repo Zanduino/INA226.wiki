@@ -15,10 +15,10 @@ The last measurement for bus voltage, shunt voltage, computed amps and computed 
       INA226.setShuntConversion(7); // set shunt conversion time 8.2446ms
       INA226.setAveraging(1024);    // set to 1024 samples
     } // of setup
-void loop() {
-  waitForConversion(); // conversion takes 1024*8.2446ms = 8.44 seconds
-  uint16_t BusMicroAmps = INA226.getBusMicroAmps();
-  Serial.print("Bus amperage is ");
-  Serial.print((float)BusMicroAmps/1000,3);
-  Serial.print(" mVolts\n");
-} // of main loop
+    void loop() {
+      waitForConversion(); // conversion takes 1024*8.2446ms = 8.44 seconds
+      uint16_t BusMicroAmps = INA226.getBusMicroAmps();
+      Serial.print("Bus amperage is ");
+      Serial.print((float)BusMicroAmps/1000,3);
+      Serial.print(" mVolts\n");
+    } // of main loop
