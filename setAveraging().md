@@ -4,7 +4,7 @@ The INA226 has two settings which effectively determine how often and how accura
 
 This function controls the second setting, namely how many of the measurements taken for the bus and shunt are averaged together before placing the results into the INA226 output registers. The number of averages range from the default of 1 measurement to a maximum of 1024 measurements.
 
-The quickest conversion rate is 140μs so the maximum measurement rate can be ~7142 measurements per second. Using the maximum conversion time of 8.244ms and the maximum average of 1024 the measurement goes up to one measurement every ~8.4 seconds. Using combinations of conversion times and averages lets the programmer control exactly how long each measurement will take. Longer measurements and higher number of averages produces more accurate results.
+The quickest conversion rate is 140μs so the maximum measurement rate can be ~7142 measurements per second (for just one of either the bus voltage or the shunt voltage). Using the maximum conversion time of 8.244ms and the maximum average of 1024 the measurement goes up to one measurement every ~8.4 seconds (per measure of bus voltage or shunt voltage). Using combinations of conversion times and averages lets the programmer control exactly how long each measurement will take. Longer measurements and higher number of averages produces more accurate results.
 
 The following are valid values for averaging:
 <table>
