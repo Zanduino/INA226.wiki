@@ -32,7 +32,7 @@ This function accepts an integer number and will round it downwards to the next 
       INA226.setAveraging(18); // rounded down to 16 
       INA226.setBusConversion(); // defaults to 8.244ms maximum
       INA226.setShuntConversion(); // defaults to 8.244ms maximum
-      // Each measurement will now take 8.244*16 = 131.904ms or about 7.5 per second
+      // Each measurement will now take 8.244*16 = 131.904ms, or about 3.75 per second for both
     } // of setup
     void loop() {
       uint16_t BusMillivolts = INA226.getBusMillivolts();
