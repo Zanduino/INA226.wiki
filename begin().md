@@ -9,9 +9,9 @@ The INA226 uses the industry standard [I2C](https://en.wikipedia.org/wiki/I%C2%B
 <th>Units</th>
 <th>Description</th>
 <tr>
- <td>Maximum Shunt Voltage</td>
- <td>milliVolts</td>
- <td>This value is determined using <a href="https://en.wikipedia.org/wiki/Ohm's_law">Ohm's law</a>. The resistance of the shunt multiplied by the maximum expected bus amps give us the shunt voltage. The INA226 has a maximum shunt voltage of ±81.92mV so the value needs to be smaller than this in order to avoid damaging the device. Correct setting of this value is important to correctly scale the readings.</td>
+ <td>Maximum Shunt Amperage</td>
+ <td>Amps</td>
+ <td>This value is determined using <a href="https://en.wikipedia.org/wiki/Ohm's_law">Ohm's law</a> from maximum voltage and resistance of the shunt. Typically the value is given on the shunt, e.g. "Maximum 75mOhm at 10A". Correct setting of this value is important to correctly scale the readings.</td>
 </tr>
 <tr>
  <td>Resistance</td>
@@ -20,17 +20,17 @@ The INA226 uses the industry standard [I2C](https://en.wikipedia.org/wiki/I%C2%B
 </tr>
 </table>
 
-I have a 200Amp / 50mV shunt which is initialized with begin(50,25);
+I have a 200Amp / 50mV shunt which is initialized with begin(200,100000);
 
 ***
 
 ### Example:
     INA226_Class INA226(); // Instantiate the class
     void setup() {
-      INA226.begin(50,100000); // 5V bus with maximum current of 500mA
-                               // A 0.1 Ohm shunt resistor generates 50mV max
-                               // Note that a power resistor should be used 
-                               // to dissipate any heat, 
-                               // Watts = Amps² x Resistance (0.025W in this case)
+      INA226.begin(200,100000); // 5V bus with maximum current of 500mA
+                                // A 0.1 Ohm shunt resistor generates 50mV max
+                                // Note that a power resistor should be used 
+                                // to dissipate any heat, 
+                                // Watts = Amps² x Resistance (0.025W in this case)
     } // of setup
 
