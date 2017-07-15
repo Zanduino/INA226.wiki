@@ -27,4 +27,3 @@
 ## Example Programs
 [BackgroundRead.ino](https://github.com/SV-Zanshin/INA226/wiki/BackgroundRead.ino)  
 [DisplayReadings.ino](https://github.com/SV-Zanshin/INA226/wiki/DisplayReadings.ino)  
-[MPPT_Output.ino](https://github.com/SV-Zanshin/INA226/wiki/MPPT_Output.ino)  
