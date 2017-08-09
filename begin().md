@@ -15,7 +15,7 @@ The INA226 uses the industry standard [I2C](https://en.wikipedia.org/wiki/I%C2%B
 </tr>
 <tr>
  <td>Resistance</td>
- <td>nanoOhms</td>
+ <td>microOhms</td>
  <td>The resistance of the shunt is the key factor in determining the amps and watts measured by the INA226. Since the library does not use floating point and many shunts for high-power applications have a resistance of 0.00025Ω (Ohm), so the value of the resistor in ohm needs to be multiplied by 1000000 to convert from Ohms to nanoOhms and allow entering the correct value without loss of precision.</td>
 </tr>
 </table>
