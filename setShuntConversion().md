@@ -1,4 +1,6 @@
-## setShuntConversion([Key]);
+## setShuntConversion(Key[,deviceNumber]);
+
+Set measurement time as specified below for the device given in "deviceNumber"; setting all devices if the "deviceNumber" parameter is omitted.
 
 Measurement time for the shunt is controlled with this function, allowing the following values:
 
@@ -26,7 +28,7 @@ The datasheet illustrates that longer measurement periods increase accuracy.
       INA226.begin(50,100000); // 5V bus with maximum current of 500mA
                                // A 0.1 Ohm shunt resistor generates 50mV max
       INA226.setMode(INA_MODE_CONTINUOUS_BUS); // only compute bus values
-      INA226.setShuntConversion(6); // set conversion time 4.156ms or 240.6 per second
+      INA226.setShuntConversion(6); // set conversion time 4.156ms or 240.6 per second for all devices
     } // of setup
 void loop() {
   uint16_t BusMicroAmps = INA226.getBusMicroAmps();
