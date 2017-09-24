@@ -1,6 +1,6 @@
-## reset();
+## reset([deviceNumber]);
 
-This function writes a reset flag to the configuration register of the INA226 and triggers a reset, equivalent to turning it off and on again. The reset is fast, at 40 microseconds.
+This function writes a reset flag to the configuration register of the INA226 specified in the optional "deviceNumber" parameter,  defaulting to resetting ALL devices that were located. This is a software reset, equivalent to turning it off and on again.  The reset is fast, at 40 microseconds.
 
 The INA226 will have the following default settings upon restart:
 * Don't average readings
