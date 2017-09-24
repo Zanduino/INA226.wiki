@@ -1,4 +1,6 @@
-## setAveraging([averages]);
+## setAveraging(averages[,deviceNumber]);
+
+The averaging, as detailed below, is set for INA226 "deviceNumber"; if the parameter is not specified then all INA226s discovered are set to the same value.
 
 The INA226 has two settings which effectively determine how often and how accurate the readings are. The first of these settings is how long a period to sample the bus and shunt voltages; these can be individually set using the [setBusConversion()](https://github.com/SV-Zanshin/INA226/wiki/setBusConversion()) and [setShuntConversion()](https://github.com/SV-Zanshin/INA226/wiki/setShuntConversion()) call respectively.
 
