@@ -1,6 +1,6 @@
 ## setBusConversion(Key[,deviceNumber]);
 
-Set cvonersion attributes as specified below for the device given in "deviceNumber"; setting all devices if the "deviceNumber" parameter is omitted.
+Set conversion attributes as specified below for the device given in "deviceNumber"; setting all devices if the "deviceNumber" parameter is omitted.
 
 Measurement time for the bus is controlled with this function, allowing the following values:
 
