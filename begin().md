@@ -27,10 +27,10 @@ I have a 200Amp / 50mV shunt which is initialized with begin(200,50000);
 ### Example:
     INA226_Class INA226(); // Instantiate the class
     void setup() {
-      INA226.begin(200,100000); // 5V bus with maximum current of 500mA
-                                // A 0.1 Ohm shunt resistor generates 50mV max
-                                // Note that a power resistor should be used 
-                                // to dissipate any heat, 
-                                // Watts = Amps² x Resistance (0.025W in this case)
+      INA226.begin(200,50000); // 5V bus with maximum current of 500mA
+                               // A 0.1 Ohm shunt resistor generates 50mV max
+                               // Note that a power resistor should be used 
+                               // to dissipate any heat, 
+                               // Watts = Amps² x Resistance (0.025W in this case)
     } // of setup
 
