@@ -14,7 +14,7 @@ This value is directly read from the INA226 registers and is not affected by the
                                // A 0.1 Ohm shunt resistor generates 50mV max
     } // of setup
     void loop() {
-      uint16_t BusMillivolts = INA226.getBusMillivolts(TRUE,0); // wait for conversion on device 0 to complete
+      uint16_t BusMillivolts = INA226.getBusMillivolts(true,0); // wait for conversion on device 0 to complete
       Serial.print("Bus voltage is ");
       Serial.print((float)BusMillivolts/1000,3);
       Serial.print(" Volts\n");
