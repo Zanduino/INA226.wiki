@@ -10,6 +10,7 @@
 [getBusMicroAmps()](https://github.com/SV-Zanshin/INA226/wiki/getBusMicroAmps())  
 [getBusMicroWatts()](https://github.com/SV-Zanshin/INA226/wiki/getBusMicroWatts())  
 [reset()](https://github.com/SV-Zanshin/INA226/wiki/reset())  
+[getMode()](https://github.com/SV-Zanshin/INA226/wiki/getMode())  
 [setMode()](https://github.com/SV-Zanshin/INA226/wiki/setMode())  
 [setAveraging()](https://github.com/SV-Zanshin/INA226/wiki/setAveraging())  
 [setBusConversion()](https://github.com/SV-Zanshin/INA226/wiki/setBusConversion())  
