@@ -20,7 +20,7 @@ The INA226 uses the industry standard [I2C](https://en.wikipedia.org/wiki/I%C2%B
 </tr>
 </table>
 
-I have a 200Amp / 50mV shunt which is initialized with begin(2000,50000);
+I have a 200Amp / 50mV shunt which is initialized with begin(200,50000);
 
 ***
 
