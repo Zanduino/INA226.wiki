@@ -1,5 +1,7 @@
 ## getBusMicroAmps([deviceNumber]);
 
+:bangbang: This library is now deprecated and has been replaced by the [INA](https://github.com/SV-Zanshin/INA) library. All existing INA226 functionality and functions have been implemented :bangbang:     
+    
 This function returns the amps on the bus for "deviceNumber" in units of microamps, defaulting to device 0 when the parameter is not specified. The measurements are not done directly but are computed from the main bus voltage as well as the shunt voltage, so the settings specified in the [begin()](https://github.com/SV-Zanshin/INA226/wiki/begin()) function call are very important; errors in those settings will result in incorrect amperage and wattage values.  Since the possible range of amps is so large, a signed 4-byte 32-bit integer value is used. The accuracy of the result remains at 15-bits of precision so the result can be reduced to the appropriate 2-byte integer value depending upon the scale.
 
 If the system mode is set to triggered measurements rather than continuous ones (see [setMode()](https://github.com/SV-Zanshin/INA226/wiki/setMode()) for details) then the next measurement is _not_ triggered by this read, that needs to be done with a call to [getBusMilliVolts()](https://github.com/SV-Zanshin/INA226/wiki/getBusMilliVolts()) or [getShuntMicroVolts()](https://github.com/SV-Zanshin/INA226/wiki/getShuntMicroVolts()).
