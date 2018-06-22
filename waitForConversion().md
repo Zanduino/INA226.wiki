@@ -1,5 +1,7 @@
 ## waitForConversion([deviceNumber]);
 
+:bangbang: This library is now deprecated and has been replaced by the [INA](https://github.com/SV-Zanshin/INA) library. All existing INA226 functionality and functions have been implemented :bangbang:     
+    
 wait for conversion to complete as specified below for the device given in "deviceNumber"; setting all devices if the "deviceNumber" parameter is omitted.
 
 The last measurement for bus voltage, shunt voltage, computed amps and computed watts is always available, the new value is being computed by the INA226 in the background, either continuously or triggered by an explicit call. The INA226 sets a flag when the currently running conversion has completed, and this function will not return until the computation has completed. It also resets the flag so that it can be set by the next conversion.
