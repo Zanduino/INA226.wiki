@@ -1,5 +1,7 @@
 ## getMode([deviceNumber]);
 
+:bangbang: This library is now deprecated and has been replaced by the [INA](https://github.com/SV-Zanshin/INA) library. All existing INA226 functionality and functions have been implemented :bangbang:     
+    
 The mode of the device specified in the optional parameter "deviceNumber" is returned. If no device is specified then it will return the value for the first device found.
 
 The INA226 has various operating modes.  The two main modes are "continuous" (the default) and "triggered". In continuous mode the devices performs measurements in the background and then places the results in the appropriate registers, then goes off and repeats the process. This means that new values are continually written to the registers without user interaction. The triggered mode will only perform measurements when explicitly triggered by the user.  Both of these modes have sub-modes which let conversions be limited to either the shunt measurements or the bus measurements or to both. The list of possible modes is as follows:
