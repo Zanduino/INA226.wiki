@@ -1,5 +1,7 @@
 ## reset([deviceNumber]);
 
+:bangbang: This library is now deprecated and has been replaced by the [INA](https://github.com/SV-Zanshin/INA) library. All existing INA226 functionality and functions have been implemented :bangbang:     
+    
 This function writes a reset flag to the configuration register of the INA226 specified in the optional "deviceNumber" parameter,  defaulting to resetting ALL devices that were located. This is a software reset, equivalent to turning it off and on again.  The reset is fast, at 40 microseconds.
 
 The INA226 will have the following default settings upon restart:
